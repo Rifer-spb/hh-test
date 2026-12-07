@@ -1,0 +1,67 @@
+yii order/db-backup --folderName=month
+
+docker compose exec php-cli php yii order/archive
+
+*/1 * * * * apache /web/app.0-cenka.ru/app/yii cron/check-rides-send-time
+на
+*/1 * * * * apache /web/app.0-cenka.ru/app/yii order/check-rides-send-time
+
+*/5 * * * * apache /web/app.0-cenka.ru/app/yii cron/check-stoped-reports
+на
+*/5 * * * * apache /web/app.0-cenka.ru/app/yii order/check-stoped-reports
+
+*/5 * * * * apache /web/app.0-cenka.ru/app/yii cron/check-tomorrow-no-paid-reports
+на
+*/5 * * * * apache /web/app.0-cenka.ru/app/yii order/check-tomorrow-no-paid-reports
+
+*/5 * * * * apache /web/app.0-cenka.ru/app/yii cron/check-telegram-documents
+на
+*/5 * * * * apache /web/app.0-cenka.ru/app/yii telegram/check-documents
+
+0 2 * * * apache /web/app.0-cenka.ru/app/yii cron/orders-archive
+на
+0 2 * * * apache /web/app.0-cenka.ru/app/yii order/archive
+
+0 15 * * * apache /web/app.0-cenka.ru/app/yii cron/clear-manager-auth-tokens
+на
+0 15 * * * apache /web/app.0-cenka.ru/app/yii user/clear-manager-auth-tokens
+
+0 1 * * * apache /web/app.0-cenka.ru/app/yii cron/update-notaries-year-count
+на
+0 1 * * * apache /web/app.0-cenka.ru/app/yii notary/update-year-count
+
+*/1 * * * * apache /web/app.0-cenka.ru/app/yii cron/check-email-bo-order
+на
+*/1 * * * * apache /web/app.0-cenka.ru/app/yii email-service/check-inbox
+
+*/1 * * * * apache /web/app.0-cenka.ru/app/yii cron/check-ride-before-15min
+на
+*/1 * * * * apache /web/app.0-cenka.ru/app/yii order/check-ride-before-15min
+
+*/1 * * * * apache /web/app.0-cenka.ru/app/yii cron/check-client-download-sign-and-zip
+на
+*/1 * * * * apache /web/app.0-cenka.ru/app/yii order/check-client-download-sign-and-zip
+
+*/1 * * * * apache /web/app.0-cenka.ru/app/yii cron/check-orders-share-files
+на
+*/1 * * * * apache /web/app.0-cenka.ru/app/yii order/check-orders-share-files
+
+*/1 * * * * apache /web/app.0-cenka.ru/app/yii cron/check-notary
+на
+*/1 * * * * apache /web/app.0-cenka.ru/app/yii notary/scan
+
+0 * * * * apache /web/app.0-cenka.ru/app/yii cron/current-archive
+на
+0 * * * * apache /web/app.0-cenka.ru/app/yii order/current-archive
+
+30 9 * * * apache /web/app.0-cenka.ru/app/yii cron/count-missed-calls
+на
+30 9 * * * apache /web/app.0-cenka.ru/app/yii call/count-missed
+
+15 23 * * * apache /web/app.0-cenka.ru/app/yii cron/db-backup --folderName=day
+на
+15 23 * * * apache /web/app.0-cenka.ru/app/yii order/db-backup --folderName=day
+
+20 23 * * 5 apache /web/app.0-cenka.ru/app/yii cron/db-backup --folderName=week
+на
+20 23 * * 5 apache /web/app.0-cenka.ru/app/yii order/db-backup --folderName=week

@@ -1,0 +1,56 @@
+{
+    "name": "rifer/hh-test",
+    "description": "HH Test",
+    "type": "project",
+    "license": "by Rifer",
+    "minimum-stability": "stable",
+    "require": {
+        "php": ">=8.2",
+        "ext-curl": "*",
+        "ext-json": "*",
+        "guzzlehttp/guzzle": "^7.8",
+        "lcobucci/jwt": "5.4.1",
+        "yiisoft/yii2": "~2.0.6",
+        "yiisoft/yii2-bootstrap": "~2.0.0",
+        "yiithings/yii2-dotenv": "*"
+    },
+    "require-dev": {
+        "codeception/codeception": "^5.1.2",
+        "codeception/module-yii2": "^1.1",
+        "phpunit/phpunit": "11.4.3",
+        "yiisoft/yii2-debug": "~2.0.0",
+        "yiisoft/yii2-faker": "~2.0.0",
+        "yiisoft/yii2-gii": "~2.0.0"
+    },
+    "config": {
+        "platform": {
+            "php": "8.2"
+        },
+        "sort-packages": true,
+        "process-timeout": 1800,
+        "fxp-asset": {
+            "enabled": false
+        },
+        "allow-plugins": {
+            "yiisoft/yii2-composer": true,
+            "ocramius/package-versions": true
+        }
+    },
+    "repositories": [
+        {
+            "type": "composer",
+            "url": "https://asset-packagist.org"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Core\\": "core",
+            "Frontend\\": "frontend/src"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests"
+        }
+    }
+}
