@@ -1,4 +1,4 @@
-# Ocenka
+# HH Test
 
 ## Установка через Docker
 
@@ -9,48 +9,11 @@
    git clone https://github.com/Rifer-spb/hh-test .
    ```
    
-2. Запустить сборку контейнеров:
+2. Запустить установку:
 
     ```
-   make docker-build
+   make install
     ```
-
-3. Установка зависимостей:
-
-    ```
-   make composer-install
-    ```
-
-4. Запустить контейнеры:
-
-   ```
-   make docker-up
-   ```
-   
-5. Инициализировать окружение фреймворка:
-
-     ```
-    make init
-     ```
-
-6. Запустить миграции базы данных:
-
-    ```
-    make migrations
-    ```
-   
-7. Установить зависимости фронта:
-
-   ```
-   make frontend-vue-install
-   ```
-
-8. Перезапустить контейнеры:
-
-   ```
-   make docker-down
-   make docker-up
-   ```
 
 ### Адрес приложения (dev):
 
