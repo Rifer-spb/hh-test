@@ -32,9 +32,7 @@ return [
     'Development' => [
         'path' => 'dev',
         'setWritable' => [
-            'client/runtime',
-            'manager/runtime',
-            'notary/runtime'
+            'shop/runtime',
         ],
         'setExecutable' => [
             'yii',
@@ -44,9 +42,7 @@ return [
     'Production' => [
         'path' => 'prod',
         'setWritable' => [
-            'client/runtime',
-            'manager/runtime',
-            'notary/runtime',
+            'shop/runtime',
         ],
         'setExecutable' => [
             'yii',
