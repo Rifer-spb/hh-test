@@ -46,6 +46,14 @@ class m170907_052038_rbac_add_index_on_auth_assignment_user_id extends Migration
         $this->db = $authManager->db;
 
         $this->createIndex($this->index, $authManager->assignmentTable, $this->column);
+
+        $auth = Yii::$app->authManager;
+
+        $admin = $auth->createRole('legal');
+        $auth->add($admin);
+
+        $user = $auth->createRole('user');
+        $auth->add($user);
     }
 
     /**

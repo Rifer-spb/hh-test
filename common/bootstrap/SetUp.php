@@ -3,8 +3,8 @@
 namespace common\bootstrap;
 
 use Yii;
-use Core\Auth\JwtService;
 use yii\base\BootstrapInterface;
+use Core\Infrastructure\Jwt;
 
 class SetUp implements BootstrapInterface
 {
@@ -14,8 +14,8 @@ class SetUp implements BootstrapInterface
         $params = Yii::$app->params;
         $components = Yii::$app->components;
 
-        $container->setSingleton(JwtService::class, function () use ($params) {
-            return new JwtService(
+        $container->setSingleton(Jwt::class, function () use ($params) {
+            return new Jwt(
                 $params['jwt']['issuer'],
                 $params['jwt']['audience'],
                 $params['jwt']['id'],

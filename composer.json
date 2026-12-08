@@ -17,10 +17,10 @@
     "require-dev": {
         "codeception/codeception": "^5.1.2",
         "codeception/module-yii2": "^1.1",
-        "phpunit/phpunit": "11.4.3",
+        "phpunit/phpunit": "^11.5.50",
         "yiisoft/yii2-debug": "~2.0.0",
         "yiisoft/yii2-faker": "~2.0.0",
-        "yiisoft/yii2-gii": "~2.0.0"
+        "yiisoft/yii2-gii": "^2.2.5"
     },
     "config": {
         "platform": {
@@ -45,7 +45,7 @@
     "autoload": {
         "psr-4": {
             "Core\\": "core",
-            "Frontend\\": "frontend/src"
+            "Shop\\": "shop/app"
         }
     },
     "autoload-dev": {

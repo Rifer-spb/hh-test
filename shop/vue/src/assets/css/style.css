@@ -1,0 +1,46 @@
+html, body {
+    font-family: "Segoe UI", sans-serif;
+    font-size: 14px;
+    background-color: #efefef;
+    height: 100%;
+}
+
+.clear {
+    clear: both;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.table {
+    display: table;
+    border-collapse: collapse;
+    margin-bottom: 0;
+    background-color: transparent;
+}
+
+.table .table {
+    background-color: transparent;
+}
+
+.tr {
+    display: table-row;
+}
+
+.tr .th {
+    font-weight: bold;
+}
+
+.th,
+.td {
+    display: table-cell;
+    font-size: 14px;
+}
+
+h1 {
+    font-size: 21px;
+    color: #363636;
+    margin-bottom: 20px;
+}

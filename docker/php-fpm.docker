@@ -1,22 +1,6 @@
 FROM php:8.2-fpm
 
-RUN apt-get update && apt-get install -y \
-    libmcrypt-dev \
-    zlib1g-dev \
-    libpng-dev \
-    libjpeg-dev \
-    libmagickwand-dev \
-    imagemagick \
-    mariadb-client \
-    && convert --version \
-    && docker-php-ext-configure gd --with-jpeg \
-    && docker-php-ext-install pdo_mysql gd \
-    && pecl install imagick \
-    && docker-php-ext-enable imagick
-
-COPY --from=mlocati/php-extension-installer /usr/bin/install-php-extensions /usr/bin/
-COPY ./docker/imagick/policy.xml /etc/ImageMagick-6/policy.xml
-
-RUN install-php-extensions zip
+RUN apt-get update && apt-get install -y libpq-dev \
+    && docker-php-ext-install pdo_pgsql
 
 WORKDIR /var
