@@ -7,13 +7,14 @@ use Core\Entities\Product\Product;
 use Core\Form\BaseSearchForm;
 use yii\data\ActiveDataProvider;
 use yii\data\ArrayDataProvider;
+use yii\data\BaseDataProvider;
 use yii\data\Pagination;
 
 class ProductSearcher
 {
-    public function search(BaseSearchForm $form): ArrayDataProvider
+    public function search(BaseSearchForm $form): BaseDataProvider
     {
-        if (!$form->validate()) {
+        if (! $form->validate()) {
             return new ActiveDataProvider([
                 'query' => Product::find()->andWhere('1 = 0'),
                 'pagination' => ['pageSize' => $form->limit],
